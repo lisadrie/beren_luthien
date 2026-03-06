@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Beren & Luthien",
+    "slug": "beren-luthien",
+    "scheme": "berenluthien",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.luthien.berenluthien"
+    },
+    "android": {
+      "package": "com.luthien.berenluthien"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
